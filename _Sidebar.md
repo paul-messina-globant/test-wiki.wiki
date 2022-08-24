@@ -4,6 +4,7 @@
 - [Functional Overview](FunctionalOverview)
 - [Quality Attributes](QualityAttributes)
 - [Constraints](Constraints)
+- [Principles](Principles)
 - [Software Architecture](SoftwareArchitecture)
 - [Code](Code)
 - [Data](Data)
