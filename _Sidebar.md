@@ -1,40 +1,16 @@
 # POD Architecture Document Template
 - [Introduction](Introduction)
-- Audience
-- Functional Overview
-- Quality Attributes
-- Constraints
-- Software Architecture
-- Code
-- Data
-- Infrastructure Architecture
-- Deployment
-- Integration Strategy
-- Development Environment
-- Operation and Support
-- Decision Log
-- Document Control
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [Audience](Audience)
+- [Functional Overview](FunctionalOverview)
+- [Quality Attributes](QualityAttributes)
+- [Constraints](Constraints)
+- [Software Architecture](SoftwareArchitecture)
+- [Code](Code)
+- [Data](Data)
+- [Infrastructure Architecture](InfrastructureArchitecture)
+- [Deployment](Deployment)
+- [Integration Strategy](IntegrationStrategy)
+- [Development Environment](DevelopmentEnvironment)
+- [Operation and Support](OperationandSupport)
+- [Decision Log](DecisionLog)
+- [Document Control](DocumentControl)
