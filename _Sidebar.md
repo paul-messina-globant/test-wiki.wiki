@@ -1,4 +1,4 @@
-# POD Architecture Document Template
+# Contents
 - [Introduction](Introduction)
 - [Audience](Audience)
 - [Functional Overview](FunctionalOverview)
