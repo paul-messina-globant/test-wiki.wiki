@@ -12,11 +12,15 @@ The purpose of the data section is to record anything that is important from a d
 - Are there any regulatory requirements for the long term archival of business data?
 - Likewise for log files and audit trails?
 - Are flat files being used for storage? If so, what format is being used?
-# Structure 
+
+## Structure 
 Keep it simple, with a short section for each element that you want to describe and include domain models or entity relationship diagrams if they help the reader. As with the advice for including class diagrams in the code section, keep any diagrams at a high level of abstraction rather than including every field and property. If people need this type of information, they can find it in the code or database (for example).
-# Motivation 
+
+## Motivation 
 The motivation for writing this section is that the data in most software systems tends to outlive the software. This section can help anybody that needs to maintain and support the data on an ongoing basis, plus anybody that needs to extract reports or undertake business intelligence activities on the data. This section can also serve as a starting point for when the software system is inevitably rewritten in the future.
-# Audience
+
+## Audience
 The audience for this section is predominantly the technical people in the software development team along with others that may help deploy, support and operate the software system.
-# Required 
+
+## Required 
 No, but most software systems are not small or trivial, and the data will likely outlive the code that created it.
