@@ -12,7 +12,7 @@ The purpose of this section is to simply record the major decisions that have be
 - ...
 
 
-Structure 
+# Structure 
 Keep it simple, with a short paragraph or an architecture decision record describing each decision that you want to record. Do refer to other resources such as proof of concepts, performance testing results or product evaluations if you have them.
 
 # Motivation 
