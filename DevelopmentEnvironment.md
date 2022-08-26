@@ -1,0 +1,30 @@
+# Development Environment
+## Development Environment Guideline
+The development environment section allows you to summarize how people new to your team install tools and set up a development environment in order to work on the software. Additionally, all environments used by the POD (continuous integration, testing, automation, UAT, production) should be described in this section.
+Intent 
+The purpose of this section is to provide instructions that take somebody from a blank operating system installation to a fully-fledged development environment.
+Structure 
+The type of things you might want to include are:
+Prerequisite versions of software needed.
+Links to software downloads (either on the Internet or locally stored).
+Links to virtual machine images.
+Environment variables, Windows registry settings, etc.
+Host name entries.
+IDE configuration.
+Build and test instructions.
+Database population scripts.
+Usernames, passwords and certificates for connecting to development and test services.
+Links to build servers.
+Environment owner
+Hardware requirements
+ 
+If you're using automated solutions (such as Vagrant, Docker, Puppet, Chef, Rundeck, etc), it's still worth including some brief information about how these solutions work, where to find the scripts and how to run them.
+
+# Motivation 
+The motivation for this section is to ensure that new developers and testers can be productive as quickly as possible.
+
+# Audience 
+The audience for this section is the technical people in the software development team, especially those who are new to the team.
+
+# Required 
+Yes, because this information is usually lost and it's essential if the software will be maintained by a different set of people from the original developers.
